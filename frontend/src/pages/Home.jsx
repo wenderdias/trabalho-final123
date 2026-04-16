@@ -109,6 +109,13 @@ const Home = () => {
               Artístico
             </Button>
             <Button 
+              variant={activeFilter === 'creative' ? 'default' : 'outline'}
+              onClick={() => setActiveFilter('creative')}
+              className={activeFilter === 'creative' ? 'bg-gray-900' : ''}
+            >
+              Projetos Criativos
+            </Button>
+            <Button 
               variant={activeFilter === 'architectural' ? 'default' : 'outline'}
               onClick={() => setActiveFilter('architectural')}
               className={activeFilter === 'architectural' ? 'bg-gray-900' : ''}

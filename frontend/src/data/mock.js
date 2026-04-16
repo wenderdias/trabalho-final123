@@ -134,16 +134,32 @@ export const portfolioProjects = [
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/kdk57vif_azulejo-gafanha-da-nazar_8884348933_o.jpg",
     description: "Estudo detalhado do artesanato cultural português em azulejaria.",
     year: "2024"
+  },
+  {
+    id: 18,
+    title: "Caixa Temática Peppa Pig",
+    category: "creative",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/s4tov1rc_WhatsApp%20Image%202026-03-05%20at%2023.22.24.jpeg",
+    description: "Design de embalagem personalizada para festas infantis - ilustrações vibrantes e cores alegres.",
+    year: "2024"
+  },
+  {
+    id: 19,
+    title: "Caixa Temática Espacial",
+    category: "creative",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/a5aj7qhe_WhatsApp%20Image%202026-03-05%20at%2022.24.27.jpeg",
+    description: "Embalagem criativa com tema espacial - foguetes, planetas e estrelas em design lúdico.",
+    year: "2024"
   }
 ];
 
 export const aboutData = {
   name: "Wender",
-  title: "Fotógrafo & Contador de Histórias Visual",
-  bio: "Especializo-me em capturar emoções humanas autênticas através de fotografia de retrato intimista e preservação do patrimônio cultural através de documentação arquitetônica e artística. Meu trabalho explora a interseção entre tradição e narrativa visual contemporânea, com foco particular em elementos culturais portugueses e retratos atemporais em preto e branco.",
+  title: "Fotógrafo & Designer Visual",
+  bio: "Especializo-me em capturar emoções humanas autênticas através de fotografia de retrato intimista e preservação do patrimônio cultural através de documentação arquitetônica e artística. Também crio experiências visuais únicas através de design de embalagens personalizadas. Meu trabalho explora a interseção entre tradição e narrativa visual contemporânea, com foco particular em elementos culturais portugueses e retratos atemporais em preto e branco.",
   experience: "10+ Anos",
   projectsCompleted: "350+",
-  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical & Vocal", "Arte em Preto & Branco", "Fotografia Teatral"]
+  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical & Vocal", "Arte em Preto & Branco", "Fotografia Teatral", "Design de Embalagens"]
 };
 
 export const contactInfo = {
