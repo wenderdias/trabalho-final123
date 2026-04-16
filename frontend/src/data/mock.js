@@ -57,6 +57,30 @@ export const portfolioProjects = [
   },
   {
     id: 8,
+    title: "Voz da Alma",
+    category: "artistic",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/plh3vt4k_dsc01683_8527582359_o.jpg",
+    description: "Performance vocal capturada em luz lateral dramática - a expressão pura da emoção.",
+    year: "2024"
+  },
+  {
+    id: 9,
+    title: "Êxtase Vocal",
+    category: "artistic",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/sibcruhy_dsc01691_8527581997_o.jpg",
+    description: "Momento de intensidade vocal - iluminação teatral revelando paixão artística.",
+    year: "2024"
+  },
+  {
+    id: 10,
+    title: "Contemplação Lírica",
+    category: "artistic",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/sef4semv_dsc01692_8528696284_o.jpg",
+    description: "Serenidade e intensidade combinadas - chiaroscuro perfeito na performance vocal.",
+    year: "2024"
+  },
+  {
+    id: 11,
     title: "Contemplação",
     category: "artistic",
     image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/i696dq4v_dsc01616_8528698106_o.jpg",
@@ -64,7 +88,7 @@ export const portfolioProjects = [
     year: "2024"
   },
   {
-    id: 9,
+    id: 12,
     title: "Luz e Emoção",
     category: "artistic",
     image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/0uxf0nsj_dsc01693_8528695648_o.jpg",
@@ -72,7 +96,7 @@ export const portfolioProjects = [
     year: "2024"
   },
   {
-    id: 10,
+    id: 13,
     title: "Azulejos de Aveiro",
     category: "architectural",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/gdgrk9za_painel-de-azulejo-com-relevo-aveiro_8885038658_o.jpg",
@@ -80,7 +104,7 @@ export const portfolioProjects = [
     year: "2024"
   },
   {
-    id: 11,
+    id: 14,
     title: "Gafanha da Nazaré",
     category: "architectural",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/kdk57vif_azulejo-gafanha-da-nazar_8884348933_o.jpg",
@@ -94,8 +118,8 @@ export const aboutData = {
   title: "Fotógrafo & Contador de Histórias Visual",
   bio: "Especializo-me em capturar emoções humanas autênticas através de fotografia de retrato intimista e preservação do patrimônio cultural através de documentação arquitetônica e artística. Meu trabalho explora a interseção entre tradição e narrativa visual contemporânea, com foco particular em elementos culturais portugueses e retratos atemporais em preto e branco.",
   experience: "8+ Anos",
-  projectsCompleted: "250+",
-  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical", "Arte em Preto & Branco", "Fotografia Teatral"]
+  projectsCompleted: "300+",
+  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical & Vocal", "Arte em Preto & Branco", "Fotografia Teatral"]
 };
 
 export const contactInfo = {
