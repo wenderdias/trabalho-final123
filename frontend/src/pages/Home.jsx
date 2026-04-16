@@ -57,9 +57,6 @@ const Home = () => {
           <p className="text-xl md:text-2xl text-gray-600 max-w-2xl mx-auto">
             {aboutData.title}
           </p>
-          <p className="text-base text-gray-500 max-w-xl mx-auto leading-relaxed">
-            Capturando momentos atemporais através da lente da emoção e herança cultural
-          </p>
           <Button 
             onClick={() => scrollToSection('portfolio')} 
             size="lg" 

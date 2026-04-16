@@ -33,3 +33,12 @@ img {
   user-select: none;
   -webkit-user-drag: none;
 }
+
+/* Hide Emergent badge */
+[class*="emergent"], 
+[id*="emergent"],
+a[href*="emergent"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
