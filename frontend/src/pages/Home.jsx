@@ -12,19 +12,35 @@ const Home = () => {
   const [activeFilter, setActiveFilter] = useState('all');
   const [selectedProject, setSelectedProject] = useState(null);
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const filteredProjects = activeFilter === 'all' 
     ? portfolioProjects 
     : portfolioProjects.filter(p => p.category === activeFilter);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Mock form submission
-    toast({
-      title: "Mensagem Enviada!",
-      description: "Obrigado por entrar em contato. Responderei em até 24 horas.",
-    });
-    setFormData({ name: '', email: '', message: '' });
+    setIsSubmitting(true);
+    
+    try {
+      const response = await axios.post(`${API}/contact`, formData);
+      
+      toast({
+        title: "Mensagem Enviada!",
+        description: "Obrigado por entrar em contato. Responderei em até 24 horas.",
+      });
+      
+      setFormData({ name: '', email: '', message: '' });
+    } catch (error) {
+      console.error('Error submitting contact form:', error);
+      toast({
+        title: "Erro ao enviar",
+        description: error.response?.data?.detail || "Tente novamente mais tarde.",
+        variant: "destructive"
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const scrollToSection = (id) => {
@@ -279,8 +295,8 @@ const Home = () => {
                   className="border-gray-300"
                 />
               </div>
-              <Button type="submit" className="w-full bg-gray-900 hover:bg-gray-800 py-6">
-                Enviar Mensagem
+              <Button type="submit" disabled={isSubmitting} className="w-full bg-gray-900 hover:bg-gray-800 py-6">
+                {isSubmitting ? 'Enviando...' : 'Enviar Mensagem'}
               </Button>
             </form>
           </div>
