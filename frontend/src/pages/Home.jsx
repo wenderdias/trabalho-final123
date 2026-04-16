@@ -21,8 +21,8 @@ const Home = () => {
     e.preventDefault();
     // Mock form submission
     toast({
-      title: "Message Sent!",
-      description: "Thank you for reaching out. I'll respond within 24 hours.",
+      title: "Mensagem Enviada!",
+      description: "Obrigado por entrar em contato. Responderei em até 24 horas.",
     });
     setFormData({ name: '', email: '', message: '' });
   };
@@ -38,9 +38,9 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
           <h1 className="text-2xl font-serif tracking-tight">Wender</h1>
           <div className="flex gap-8">
-            <button onClick={() => scrollToSection('portfolio')} className="text-sm hover:text-gray-600 transition-colors">Portfolio</button>
-            <button onClick={() => scrollToSection('about')} className="text-sm hover:text-gray-600 transition-colors">About</button>
-            <button onClick={() => scrollToSection('contact')} className="text-sm hover:text-gray-600 transition-colors">Contact</button>
+            <button onClick={() => scrollToSection('portfolio')} className="text-sm hover:text-gray-600 transition-colors">Portfólio</button>
+            <button onClick={() => scrollToSection('about')} className="text-sm hover:text-gray-600 transition-colors">Sobre</button>
+            <button onClick={() => scrollToSection('contact')} className="text-sm hover:text-gray-600 transition-colors">Contato</button>
           </div>
         </div>
       </nav>
@@ -58,14 +58,14 @@ const Home = () => {
             {aboutData.title}
           </p>
           <p className="text-base text-gray-500 max-w-xl mx-auto leading-relaxed">
-            Capturing timeless moments through the lens of emotion and cultural heritage
+            Capturando momentos atemporais através da lente da emoção e herança cultural
           </p>
           <Button 
             onClick={() => scrollToSection('portfolio')} 
             size="lg" 
             className="mt-8 bg-gray-900 hover:bg-gray-800 text-white px-8 py-6 text-base"
           >
-            View Portfolio
+            Ver Portfólio
           </Button>
         </div>
       </section>
@@ -74,8 +74,8 @@ const Home = () => {
       <section id="portfolio" className="py-24 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-serif mb-4 text-gray-900">Portfolio</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">A curated collection of visual stories</p>
+            <h2 className="text-4xl md:text-5xl font-serif mb-4 text-gray-900">Portfólio</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">Uma coleção curada de histórias visuais</p>
           </div>
 
           {/* Filter Buttons */}
@@ -85,21 +85,28 @@ const Home = () => {
               onClick={() => setActiveFilter('all')}
               className={activeFilter === 'all' ? 'bg-gray-900' : ''}
             >
-              All Work
+              Todos os Trabalhos
             </Button>
             <Button 
               variant={activeFilter === 'portraits' ? 'default' : 'outline'}
               onClick={() => setActiveFilter('portraits')}
               className={activeFilter === 'portraits' ? 'bg-gray-900' : ''}
             >
-              Portraits
+              Retratos
+            </Button>
+            <Button 
+              variant={activeFilter === 'musical' ? 'default' : 'outline'}
+              onClick={() => setActiveFilter('musical')}
+              className={activeFilter === 'musical' ? 'bg-gray-900' : ''}
+            >
+              Performance Musical
             </Button>
             <Button 
               variant={activeFilter === 'architectural' ? 'default' : 'outline'}
               onClick={() => setActiveFilter('architectural')}
               className={activeFilter === 'architectural' ? 'bg-gray-900' : ''}
             >
-              Architectural
+              Arquitetônico
             </Button>
           </div>
 
@@ -168,22 +175,22 @@ const Home = () => {
               />
             </div>
             <div className="space-y-6">
-              <h2 className="text-4xl md:text-5xl font-serif text-gray-900">About</h2>
+              <h2 className="text-4xl md:text-5xl font-serif text-gray-900">Sobre</h2>
               <p className="text-lg text-gray-600 leading-relaxed">{aboutData.bio}</p>
               
               <div className="grid grid-cols-2 gap-6 pt-6">
                 <div>
                   <p className="text-3xl font-serif text-gray-900">{aboutData.experience}</p>
-                  <p className="text-sm text-gray-600">Experience</p>
+                  <p className="text-sm text-gray-600">Experiência</p>
                 </div>
                 <div>
                   <p className="text-3xl font-serif text-gray-900">{aboutData.projectsCompleted}</p>
-                  <p className="text-sm text-gray-600">Projects</p>
+                  <p className="text-sm text-gray-600">Projetos</p>
                 </div>
               </div>
 
               <div className="pt-6">
-                <h3 className="text-lg font-semibold mb-3 text-gray-900">Specializations</h3>
+                <h3 className="text-lg font-semibold mb-3 text-gray-900">Especializações</h3>
                 <div className="flex flex-wrap gap-2">
                   {aboutData.specializations.map((spec, index) => (
                     <Badge key={index} variant="secondary" className="px-3 py-1">{spec}</Badge>
@@ -199,13 +206,13 @@ const Home = () => {
       <section id="contact" className="py-24 px-6 bg-white">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-serif mb-4 text-gray-900">Get in Touch</h2>
-            <p className="text-gray-600">Let's create something beautiful together</p>
+            <h2 className="text-4xl md:text-5xl font-serif mb-4 text-gray-900">Entre em Contato</h2>
+            <p className="text-gray-600">Vamos criar algo belo juntos</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             <div className="space-y-6">
-              <h3 className="text-2xl font-serif text-gray-900">Contact Information</h3>
+              <h3 className="text-2xl font-serif text-gray-900">Informações de Contato</h3>
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
                   <Mail className="w-5 h-5 text-gray-600 mt-1" />
@@ -234,7 +241,7 @@ const Home = () => {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
                 <Input 
-                  placeholder="Your Name"
+                  placeholder="Seu Nome"
                   value={formData.name}
                   onChange={(e) => setFormData({...formData, name: e.target.value})}
                   required
@@ -244,7 +251,7 @@ const Home = () => {
               <div>
                 <Input 
                   type="email"
-                  placeholder="Your Email"
+                  placeholder="Seu Email"
                   value={formData.email}
                   onChange={(e) => setFormData({...formData, email: e.target.value})}
                   required
@@ -253,7 +260,7 @@ const Home = () => {
               </div>
               <div>
                 <Textarea 
-                  placeholder="Your Message"
+                  placeholder="Sua Mensagem"
                   value={formData.message}
                   onChange={(e) => setFormData({...formData, message: e.target.value})}
                   required
@@ -262,7 +269,7 @@ const Home = () => {
                 />
               </div>
               <Button type="submit" className="w-full bg-gray-900 hover:bg-gray-800 py-6">
-                Send Message
+                Enviar Mensagem
               </Button>
             </form>
           </div>

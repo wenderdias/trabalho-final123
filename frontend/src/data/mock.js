@@ -4,7 +4,7 @@ export const portfolioProjects = [
     title: "Marta - Studio Session",
     category: "portraits",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/mwqfztfh_marta-aula_8525575144_o.jpg",
-    description: "Intimate black and white portrait capturing natural elegance and emotion.",
+    description: "Retrato intimista em preto e branco capturando elegância natural e emoção.",
     year: "2024"
   },
   {
@@ -12,7 +12,7 @@ export const portfolioProjects = [
     title: "Sasa - Natural Light",
     category: "portraits",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/tlwixyo8_sasa_8525569006_o.jpg",
-    description: "Minimalist portrait study exploring light, texture, and human expression.",
+    description: "Estudo minimalista de retrato explorando luz, textura e expressão humana.",
     year: "2024"
   },
   {
@@ -20,34 +20,50 @@ export const portfolioProjects = [
     title: "Jessica - Authentic Moments",
     category: "portraits",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/dts8se6v_jessica-aula-1_8525577330_o.jpg",
-    description: "Capturing genuine joy and spontaneous beauty in monochrome.",
+    description: "Capturando alegria genuína e beleza espontânea em monocromático.",
     year: "2024"
   },
   {
     id: 4,
-    title: "Azulejos de Aveiro",
-    category: "architectural",
-    image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/gdgrk9za_painel-de-azulejo-com-relevo-aveiro_8885038658_o.jpg",
-    description: "Portuguese ceramic tile heritage - intricate relief patterns telling stories of tradition.",
+    title: "Melodia em Sombras",
+    category: "musical",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/0lkslti0_8535420648_bedede9153_b.jpg",
+    description: "Performance artística de flauta transversal - um estudo dramático de luz e música.",
     year: "2024"
   },
   {
     id: 5,
+    title: "Harmonia Visual",
+    category: "musical",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/wvqgj4yz_8534311453_9f42d76c75_b.jpg",
+    description: "A arte da performance musical capturada em contraste alto - expressão pura.",
+    year: "2024"
+  },
+  {
+    id: 6,
+    title: "Azulejos de Aveiro",
+    category: "architectural",
+    image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/gdgrk9za_painel-de-azulejo-com-relevo-aveiro_8885038658_o.jpg",
+    description: "Herança cultural portuguesa - padrões intricados de azulejos contando histórias de tradição.",
+    year: "2024"
+  },
+  {
+    id: 7,
     title: "Gafanha da Nazaré Tiles",
     category: "architectural",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/kdk57vif_azulejo-gafanha-da-nazar_8884348933_o.jpg",
-    description: "Detailed study of Portuguese azulejo artistry and cultural craftsmanship.",
+    description: "Estudo detalhado do artesanato cultural português em azulejaria.",
     year: "2024"
   }
 ];
 
 export const aboutData = {
   name: "Wender",
-  title: "Photographer & Visual Storyteller",
-  bio: "I specialize in capturing authentic human emotions through intimate portrait photography and preserving cultural heritage through architectural documentation. My work explores the intersection of tradition and contemporary visual storytelling, with a particular focus on Portuguese cultural elements and timeless black and white portraiture.",
-  experience: "8+ Years",
+  title: "Fotógrafo & Contador de Histórias Visual",
+  bio: "Especializo-me em capturar emoções humanas autênticas através de fotografia de retrato intimista e preservação do patrimônio cultural através de documentação arquitetônica e artística. Meu trabalho explora a interseção entre tradição e narrativa visual contemporânea, com foco particular em elementos culturais portugueses e retratos atemporais em preto e branco.",
+  experience: "8+ Anos",
   projectsCompleted: "200+",
-  specializations: ["Portrait Photography", "Architectural Photography", "Cultural Documentation", "Black & White Fine Art"]
+  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical", "Arte em Preto & Branco"]
 };
 
 export const contactInfo = {
