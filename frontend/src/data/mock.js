@@ -25,6 +25,14 @@ export const portfolioProjects = [
   },
   {
     id: 4,
+    title: "Elegância Tradicional",
+    category: "portraits",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/cidkck41_8524469921_6ece1145a2_q.jpg",
+    description: "Detalhes artesanais e expressão serena - uma celebração da tradição.",
+    year: "2024"
+  },
+  {
+    id: 5,
     title: "Melodia em Sombras",
     category: "musical",
     image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/0lkslti0_8535420648_bedede9153_b.jpg",
@@ -32,7 +40,7 @@ export const portfolioProjects = [
     year: "2024"
   },
   {
-    id: 5,
+    id: 6,
     title: "Harmonia Visual",
     category: "musical",
     image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/wvqgj4yz_8534311453_9f42d76c75_b.jpg",
@@ -40,7 +48,31 @@ export const portfolioProjects = [
     year: "2024"
   },
   {
-    id: 6,
+    id: 7,
+    title: "Intensidade Musical",
+    category: "musical",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/5oh94rod_dsc01421_8527584579_o.jpg",
+    description: "Momento intenso de concentração musical - luz dramática revelando emoção.",
+    year: "2024"
+  },
+  {
+    id: 8,
+    title: "Contemplação",
+    category: "artistic",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/i696dq4v_dsc01616_8528698106_o.jpg",
+    description: "Expressão teatral em chiaroscuro - jogo de luz e sombra na performance.",
+    year: "2024"
+  },
+  {
+    id: 9,
+    title: "Luz e Emoção",
+    category: "artistic",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/0uxf0nsj_dsc01693_8528695648_o.jpg",
+    description: "Performance artística capturando movimento e emoção em contraste dramático.",
+    year: "2024"
+  },
+  {
+    id: 10,
     title: "Azulejos de Aveiro",
     category: "architectural",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/gdgrk9za_painel-de-azulejo-com-relevo-aveiro_8885038658_o.jpg",
@@ -48,8 +80,8 @@ export const portfolioProjects = [
     year: "2024"
   },
   {
-    id: 7,
-    title: "Gafanha da Nazaré Tiles",
+    id: 11,
+    title: "Gafanha da Nazaré",
     category: "architectural",
     image: "https://customer-assets.emergentagent.com/job_fece397d-52ef-4135-886d-86c07219d157/artifacts/kdk57vif_azulejo-gafanha-da-nazar_8884348933_o.jpg",
     description: "Estudo detalhado do artesanato cultural português em azulejaria.",
@@ -62,8 +94,8 @@ export const aboutData = {
   title: "Fotógrafo & Contador de Histórias Visual",
   bio: "Especializo-me em capturar emoções humanas autênticas através de fotografia de retrato intimista e preservação do patrimônio cultural através de documentação arquitetônica e artística. Meu trabalho explora a interseção entre tradição e narrativa visual contemporânea, com foco particular em elementos culturais portugueses e retratos atemporais em preto e branco.",
   experience: "8+ Anos",
-  projectsCompleted: "200+",
-  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical", "Arte em Preto & Branco"]
+  projectsCompleted: "250+",
+  specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical", "Arte em Preto & Branco", "Fotografia Teatral"]
 };
 
 export const contactInfo = {
