@@ -166,6 +166,22 @@ export const portfolioProjects = [
     image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/m681fvvx_WhatsApp%20Image%202026-03-04%20at%2022.40.25.jpeg",
     description: "Embalagem com motivos de arte folclórica portuguesa - galo de Barcelos e flores vibrantes.",
     year: "2024"
+  },
+  {
+    id: 22,
+    title: "Sacola 'Espalha a Tua Alegria'",
+    category: "creative",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/wdt8coxs_WhatsApp%20Image%202026-03-08%20at%2022.18.42.jpeg",
+    description: "Sacola vibrante com ilustração tropical e mensagem inspiradora - design alegre e colorido.",
+    year: "2024"
+  },
+  {
+    id: 23,
+    title: "Sacola 'Brilha com a Tua Própria Luz'",
+    category: "creative",
+    image: "https://customer-assets.emergentagent.com/job_photo-gallery-455/artifacts/95t8x6zu_WhatsApp%20Image%202026-03-04%20at%2019.28.04.jpeg",
+    description: "Design elegante em preto e dourado - ilustração minimalista sofisticada com mensagem empoderadora.",
+    year: "2024"
   }
 ];
 
@@ -174,7 +190,7 @@ export const aboutData = {
   title: "Fotógrafo & Designer Visual",
   bio: "Especializo-me em capturar emoções humanas autênticas através de fotografia de retrato intimista e preservação do patrimônio cultural através de documentação arquitetônica e artística. Também crio experiências visuais únicas através de design de embalagens personalizadas. Meu trabalho explora a interseção entre tradição e narrativa visual contemporânea, com foco particular em elementos culturais portugueses e retratos atemporais em preto e branco.",
   experience: "10+ Anos",
-  projectsCompleted: "400+",
+  projectsCompleted: "450+",
   specializations: ["Fotografia de Retrato", "Fotografia Arquitetônica", "Documentação Cultural", "Performance Musical & Vocal", "Arte em Preto & Branco", "Fotografia Teatral", "Design de Embalagens"]
 };
 
